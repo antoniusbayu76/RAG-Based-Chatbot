@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+.venv/
+
+# FAISS index
+faiss_index/
+
+# Ignore all PDF files in data folder
+data/*.pdf
+
+# BUT keep data.txt
+!data/data.txt
